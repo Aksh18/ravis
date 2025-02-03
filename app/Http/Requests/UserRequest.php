@@ -23,6 +23,7 @@ class UserRequest extends FormRequest
     {
         return [
             'name' => 'required|string|max:255',
+            'mobile' => 'required|digits:10', 
             'email' => 'required|string|email|max:255',
             'password' => 'required|string|min:6|confirmed',
         ];
