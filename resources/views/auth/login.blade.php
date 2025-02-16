@@ -42,6 +42,7 @@
             <x-primary-button class="ms-3">
                 {{ __('Log in') }}
             </x-primary-button>
+            <a href="{{ route('login.google') }}" class="btn btn-lg btn-primary">Login with Google</a>
         </div>
     </form>
 </x-guest-layout>

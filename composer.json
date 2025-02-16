@@ -9,9 +9,10 @@
         "guzzlehttp/guzzle": "^7.2",
         "laravel/framework": "^10.10",
         "laravel/sanctum": "^3.3",
-        "laravel/socialite": "^5.17",
+        "laravel/socialite": "^5.18",
         "laravel/tinker": "^2.8",
         "spatie/laravel-permission": "*",
+        "twilio/sdk": "^8.3",
         "tymon/jwt-auth": "^2.1"
     },
     "require-dev": {

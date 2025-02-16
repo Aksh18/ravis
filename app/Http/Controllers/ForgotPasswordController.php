@@ -11,7 +11,7 @@ class ForgotPasswordController extends Controller
     {
         $request->validate(['email' => 'required|email']);
         $status = Password::sendResetLink($request->only('email'));
-
+// dd($status);
         return $status === Password::RESET_LINK_SENT ? response()->json([
             'message'=> __($status)
         ],200) : response()->json([
