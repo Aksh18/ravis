@@ -6,6 +6,8 @@ use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ForgotPasswordController;
 use App\Http\Controllers\ResetPasswordController;
 use App\Http\Controllers\OTPController;
+use App\Http\Controllers\IssueController;
+
 
 /*
 |--------------------------------------------------------------------------
@@ -41,6 +43,9 @@ Route::post('send-otp', [OTPController::class, 'sendOTP']);
 Route::post('verify-otp', [OTPController::class, 'verifyOTP']);
 Route::post('send-otp-email', [OTPController::class, 'sendOTPEmail']);
 Route::post('verify-otp-email', [OTPController::class, 'verifyOTPEmail']);
+Route::post('complaints', [IssueController::class, 'store']);
+Route::get('complaints/{userId}', [IssueController::class, 'index']);
+
 // Route::post('password/reset',[ResetPasswordController :: class, 'reset'])->name('password.reset');
 Route::middleware(['auth:api'])->group(function(){
     Route::post('me',[AuthController::class,'me']);
